@@ -1,0 +1,19 @@
+Daily Digest Edge
+Copyright 2026 Marcello Morettoni and Daily Digest Edge contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product runs third-party on-device models and libraries that carry their
+own licenses and terms — your use of them is subject to those terms:
+
+  - Google AI Edge / MediaPipe LLM Inference (com.google.mediapipe:tasks-genai)
+      Apache License 2.0
+  - LiteRT-LM (com.google.ai.edge.litertlm:litertlm-android)
+      Apache License 2.0
+  - Gemma models (Gemma 3, Gemma 4) downloaded at runtime
+      Subject to the Gemma Terms of Use — https://ai.google.dev/gemma/terms
+      These model weights are NOT distributed with this software; users
+      download them themselves and accept Google's terms in doing so.
+
+The application code in this repository is the original work of the authors and
+is provided under the Apache License 2.0.

@@ -1,0 +1,4 @@
+<resources>
+    <!-- app_name is provided per product flavor via resValue() in app/build.gradle.kts
+         (e.g. "Daily Digest (G3)" / "Daily Digest (G4)"). -->
+</resources>

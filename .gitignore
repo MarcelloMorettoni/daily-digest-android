@@ -1,0 +1,49 @@
+# ─── Android / Gradle build outputs ───────────────────────────────────────
+*.iml
+.gradle/
+.kotlin/
+build/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Local machine config — never commit (contains absolute SDK path)
+local.properties
+
+# IDE
+/.idea/
+.DS_Store
+
+# ─── This project's tooling ───────────────────────────────────────────────
+# Gradle distribution bootstrapped by scripts/build-apk.sh (large, machine-local)
+/.gradle-dist/
+# Build logs and per-flavor APK output folders produced by the build script
+*.log
+/gemma3/
+/gemma4/
+
+# ─── Build artifacts ──────────────────────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# ─── Model weights (large; download/sideload at runtime, never commit) ─────
+*.task
+*.litertlm
+*.bin
+*.tflite
+
+# ─── Secrets / signing ────────────────────────────────────────────────────
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+local.env
+
+# ─── Personal test feedback (may contain screenshots with tokens) ─────────
+/feedbacks/
+
+# NOTE: the Gradle wrapper (gradlew, gradlew.bat, gradle/wrapper/*) IS committed
+# on purpose so anyone can build without a local Gradle install.
